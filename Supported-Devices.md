@@ -3,7 +3,7 @@
 Browser | OS | Supported | Notes
 -|-|-|-
 Webkit (Chrome-based)* | Cross-platform | :heavy_check_mark: |
-Firefox | Cross-platform | :heavy_minus_mark: | Does not support 'installation' but still installs service worker.
+Firefox | Cross-platform | :heavy_minus_sign: | Does not support 'installation' but still installs service worker.
 
 # Mobile
 
