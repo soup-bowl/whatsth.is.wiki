@@ -1,3 +1,8 @@
+The classifications for support (unless contradicted in 'Notes') is:
+
+* Author has a valid device to test this on (Currently possess: Linux, iOS, Android, Ubuntu Touch).
+* Browser has good enough ECMAScript support and understands [service workers](https://web.dev/learn/pwa/service-workers/).
+
 # Desktop
 
 Browser | OS | Supported | Notes
